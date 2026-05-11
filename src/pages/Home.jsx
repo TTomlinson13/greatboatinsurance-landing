@@ -2,8 +2,7 @@ import { Link } from 'react-router-dom'
 import { blogPosts } from '../data/blog'
 
 const CANOPY_URL = "https://app.usecanopy.com/c/tomlinson-and-co"
-const WUFOO_HASH = "m1oswkl10mo45k2"
-const WUFOO_URL = `https://hoinsurance.wufoo.com/forms/${WUFOO_HASH}/`
+const WUFOO_URL = "https://hoinsurance.wufoo.com/forms/m1xkfrhr1161hue/"
 const PHONE = "800-616-1418"
 
 export default function Home() {
