@@ -2,6 +2,8 @@ import { Link } from 'react-router-dom'
 import { blogPosts } from '../data/blog'
 
 const CANOPY_URL = "https://app.usecanopy.com/c/tomlinson-and-co"
+const WUFOO_HASH = "m1oswkl10mo45k2"
+const WUFOO_URL = `https://hoinsurance.wufoo.com/forms/${WUFOO_HASH}/`
 const PHONE = "800-616-1418"
 
 export default function Home() {
@@ -37,7 +39,11 @@ export default function Home() {
         <div className="flex flex-col sm:flex-row gap-4 justify-center">
           <a href={CANOPY_URL} target="_blank" rel="noopener noreferrer"
             className="bg-white text-[#0077b6] font-bold py-4 px-10 rounded-xl text-xl hover:bg-blue-50 transition shadow-lg">
-            Get a Free Quote →
+            ⚡ Instant Quote →
+          </a>
+          <a href={WUFOO_URL} target="_blank" rel="noopener noreferrer"
+            className="bg-[#90e0ef] text-[#0077b6] font-bold py-4 px-10 rounded-xl text-xl hover:bg-white transition shadow-lg">
+            📋 Detailed Quote Form
           </a>
           <a href={`tel:${PHONE.replace(/-/g,'')}`}
             className="border-2 border-white text-white font-bold py-4 px-10 rounded-xl text-xl hover:bg-white hover:text-[#0077b6] transition">
