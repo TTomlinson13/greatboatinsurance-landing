@@ -47,7 +47,7 @@ Ready to protect your boat with the right insurance policy? Call **800-616-1418*
   },
   {
     title: "Hull Damage vs Liability: Understanding Florida Boat Insurance",
-    slug: "hull-damage-vs-liability-understanding-florida-boat-insuranc",
+    slug: "hull-damage-vs-liability-understanding-florida-boat-insurance",
     excerpt: "Owning a boat in Florida is a dream come true for many, but protecting your investment is essential. Boat insurance ensures you\u2019re covered for accidents, damage",
     content: `# Hull Damage vs Liability: Understanding Florida Boat Insurance  
 
